@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hemanth Sai Ganesh | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{
+background:linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+color:white;
+scroll-behavior:smooth;
+}
+section{padding:80px 10%}
+h1,h2,h3{font-weight:700}
+.section-title{text-align:center;font-size:2.4rem;margin-bottom:50px}
+.section-title::after{
+content:'';
+width:90px;height:4px;background:#00e6e6;
+display:block;margin:10px auto;border-radius:5px;
+}
+.hero{
+height:100vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center;text-align:center;
+}
+.hero h1{font-size:3.2rem}
+.hero p{margin:15px 0;font-size:1.2rem;opacity:.9}
+.btn{
+padding:12px 28px;border-radius:30px;
+background:#00e6e6;color:#000;
+text-decoration:none;font-weight:600;
+transition:.3s;margin:8px;
+}
+.btn:hover{background:#00b3b3;transform:scale(1.05)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+
+.card{
+background:rgba(255,255,255,.1);
+backdrop-filter:blur(10px);
+padding:25px;border-radius:18px;
+transition:.4s;
+}
+.card:hover{transform:translateY(-10px);background:rgba(255,255,255,.18)}
+
+.badge{
+display:inline-block;padding:6px 14px;
+background:#00e6e6;color:#000;
+border-radius:20px;margin:5px;font-size:.85rem;
+}
+
+.timeline{
+border-left:3px solid #00e6e6;padding-left:30px
+}
+.timeline-item{margin-bottom:40px}
+.timeline-item h3{color:#00e6e6}
+
+.contact{text-align:center}
+.contact a{color:#00e6e6;text-decoration:none;font-weight:600}
+
+footer{text-align:center;padding:20px;background:rgba(0,0,0,.3)}
+
+.hidden{opacity:0;transform:translateY(40px);transition:.8s}
+.show{opacity:1;transform:translateY(0)}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+<h1>Hemanth Sai Ganesh Sanikommu</h1>
+<p>Full Stack Developer</p>
+<div>
+<a href="mailto:sai484211@gmail.com" class="btn">Email Me</a>
+<a href="https://github.com/Hemanth2895/" target="_blank" class="btn">GitHub</a>
+<a href="https://www.linkedin.com/in/hemanth-sai-ganesh-sanikommu/" target="_blank" class="btn">LinkedIn</a>
+</div>
+</div>
+
+<!-- ABOUT -->
+<section class="hidden">
+<h2 class="section-title">About Me</h2>
+<p style="max-width:900px;margin:auto;text-align:center;line-height:1.8">
+B.Tech IT student at PVPSIT with strong interest in Full Stack Development,
+Machine Learning, and Data Structures & Algorithms. Hands-on experience
+through internships, real-world projects, and continuous learning.
+</p>
+</section>
+
+<!-- SKILLS -->
+<section class="hidden">
+<h2 class="section-title">Skills</h2>
+<div class="card">
+<h3>Proficient</h3>
+<span class="badge">JavaScript</span>
+<span class="badge">Node.js</span>
+<span class="badge">MongoDB</span>
+<span class="badge">DSA</span>
+</div><br>
+<div class="card">
+<h3>Comfortable</h3>
+<span class="badge">Java</span>
+<span class="badge">C++</span>
+<span class="badge">Python</span>
+<span class="badge">HTML</span>
+<span class="badge">CSS</span>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="hidden">
+<h2 class="section-title">Experience</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h3>Machine Learning Intern</h3>
+<p><b>SOLETE – APSCHE</b> | Apr 2025 – Jun 2025</p>
+<p>Built ML pipelines, worked with AWS SageMaker, visualization, NLP & CV basics.</p>
+</div>
+<div class="timeline-item">
+<h3>Web Development Intern</h3>
+<p><b>VaultofCode</b> | Jul 2025 – Aug 2025</p>
+<p>Responsive websites, UI recreation, JS interactivity, forms & components.</p>
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section class="hidden">
+<h2 class="section-title">Projects</h2>
+<div class="grid">
+<div class="card">
+<h3>ML Pipeline Implementation</h3>
+<p>End-to-end ML workflow with visualization & AWS SageMaker.</p>
+</div>
+<div class="card">
+<h3>Responsive Portfolio</h3>
+<p>Modern portfolio using HTML, CSS & JavaScript.</p>
+</div>
+<div class="card">
+<h3>Tic-Tac-Toe Web App</h3>
+<p>Interactive browser-based XO game.</p>
+</div>
+<div class="card">
+<h3>Banking Management System</h3>
+<p>Full stack banking app with authentication & validation.</p>
+</div>
+</div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section class="hidden">
+<h2 class="section-title">Certifications</h2>
+<div class="grid">
+<div class="card">Java & Advanced OOP – Infosys</div>
+<div class="card">HTML, CSS, JavaScript – Infosys</div>
+<div class="card">AI Fundamentals – NPTEL</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact hidden">
+<h2 class="section-title">Contact</h2>
+<p>Email: <b>sai484211@gmail.com</b></p>
+<p>Phone: <b>7337280274</b></p>
+</section>
+
+<footer>
+© 2026 | Designed and Developed by Hemanth Sai Ganesh
+</footer>
+
+
+<script>
+const obs=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add("show")})
+},{threshold:.2});
+document.querySelectorAll(".hidden").forEach(el=>obs.observe(el));
+</script>
+
+</body>
+</html>
